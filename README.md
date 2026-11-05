@@ -88,7 +88,7 @@ Interactive To-Do List
 **[HOME-LOAN-LEDGER](https://github.com/Kritsana-Kraiwitanusorn/Home-Loan-Monitor)**
 Home Loan Installment Monitor
 `Google Ai Studio`, `Full Stack`
-· [🔗 Link](https://buckbest-homeloan-monitor.ai.studio/)
+· [🔗 Link](https://home-loan-monitor.ai.studio/)
 
 </td>
 </tr>
