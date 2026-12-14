@@ -76,6 +76,26 @@ My Portfolio with Live Demo
 
 <td width="30%" valign="top">
   
+**[MY-SMART-TODO](https://github.com/Kritsana-Kraiwitanusorn/my-smart-todo)**
+Interactive To-Do List
+`CSS`
+· [🔗 Link](https://my-smart-todo-9qbftk2ar-kritsana-kraiwitanusorns-projects.vercel.app/)
+
+</td>
+
+<td width="30%" valign="top">
+  
+**[HOME-LOAN-LEDGER](https://github.com/Kritsana-Kraiwitanusorn/Home-Loan-Monitor)**
+Home Loan Installment Monitor
+`Google Ai Studio`, `Full Stack`
+· [🔗 Link](https://home-loan-monitor.ai.studio/)
+
+</td>
+</tr>
+
+<tr>
+<td width="30%" valign="top">
+  
 **[DCA-WEALTH-SIMULATOR](https://github.com/Kritsana-Kraiwitanusorn/DCA-Wealth-Simulator)**
 Dollar-Cost Averaging Investment Simulator
 `JavaScript`
@@ -89,6 +109,15 @@ Dollar-Cost Averaging Investment Simulator
 Personal Wedding Website
 `HTML` · `CSS`
 · [🔗 Link](https://kritsana-kraiwitanusorn.github.io/wedding/)
+
+</td>
+
+<td width="30%" valign="top">
+  
+**[PROMPT-HUP](https://github.com/Kritsana-Kraiwitanusorn/PromptHup)**
+Prompt Source Library 1
+`JavaScript`
+· [🔗 Link](https://kritsana-kraiwitanusorn.github.io/PromptHup/)
 
 </td>
 
