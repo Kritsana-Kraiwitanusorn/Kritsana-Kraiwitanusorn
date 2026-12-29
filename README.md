@@ -10,7 +10,7 @@
 
 ### 👋 ABOUT ME
 
-**Data Architect & Strategic Analyst** with **7+ years of experience** in Data Automation and Pipeline Optimization for large-scale datasets. Expert in translating complex business rules into robust programmatic logic and Credit Risk Analytics to mitigate portfolio risk and optimize sales incentives.
+**Data Center & Strategic Analyst** with **7+ years of experience** in Data Automation and Pipeline Optimization for large-scale datasets. Expert in translating complex business rules into robust programmatic logic and Credit Risk Analytics to mitigate portfolio risk and optimize sales incentives.
 
 Highly proficient in **SQL, SAS, and VBScript**, automating daily reporting workflows with a strong focus on building centralized Data Repositories and standardizing Master Data. Demonstrated ability to transform complex business requirements into high-impact Lead Generation and Portfolio Monitoring systems.
 
